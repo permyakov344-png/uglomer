@@ -9,9 +9,10 @@ import zipfile
 
 BOARD_FILES = [
     "main.py",
+    "ui.py",
+    "ui_font.py",
     "lcd_driver.py",
     "imu_qmi8658.py",
-    "writer.py",
     "courier20.py",
     "boolpalette.py",
 ]
